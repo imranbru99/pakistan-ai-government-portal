@@ -1,0 +1,420 @@
+{
+  "name": "Pakistan",
+  "slug": "pakistan",
+  "iso2": "PK",
+  "accent": "#01411C",
+  "capital": "Islamabad",
+  "officialName": "Islamic Republic of Pakistan",
+  "tagline": "Islamabad desks for the Sharif cabinet, NADRA and BISP",
+  "population": "About 240 million",
+  "departmentsOnline": 6,
+  "languages": [
+    "Urdu",
+    "English"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "Names Prime Minister Shehbaz Sharif and President Asif Ali Zardari",
+    "Uses NADRA, the Federal Board of Revenue and the Benazir Income Support Programme",
+    "Routes by province, district and tehsil, from Lahore and Karachi to Peshawar and Quetta"
+  ],
+  "priorityServices": [
+    "nhsrc",
+    "federal-education",
+    "finance",
+    "interior",
+    "bisp",
+    "food-security"
+  ],
+  "nationalFocus": "CNIC, FBR and BISP files, then the province, district and tehsil that keep the local record.",
+  "geo": {
+    "levels": [
+      "Province",
+      "District",
+      "Tehsil"
+    ],
+    "regions": [
+      {
+        "name": "Punjab",
+        "districts": [
+          {
+            "name": "Lahore",
+            "areas": [
+              "Lahore City",
+              "Model Town"
+            ]
+          },
+          {
+            "name": "Faisalabad",
+            "areas": [
+              "Faisalabad City",
+              "Jaranwala"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sindh",
+        "districts": [
+          {
+            "name": "Karachi East",
+            "areas": [
+              "Gulshan",
+              "Jamshed"
+            ]
+          },
+          {
+            "name": "Hyderabad",
+            "areas": [
+              "Hyderabad City",
+              "Latifabad"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Khyber Pakhtunkhwa",
+        "districts": [
+          {
+            "name": "Peshawar",
+            "areas": [
+              "Peshawar City",
+              "Hashtnagar"
+            ]
+          },
+          {
+            "name": "Mardan",
+            "areas": [
+              "Mardan",
+              "Takht Bhai"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Balochistan",
+        "districts": [
+          {
+            "name": "Quetta",
+            "areas": [
+              "Quetta City",
+              "Sariab"
+            ]
+          },
+          {
+            "name": "Gwadar",
+            "areas": [
+              "Gwadar",
+              "Pasni"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Federal parliamentary republic. The Prime Minister leads the Cabinet and the President is head of state.",
+  "executive": "President Asif Ali Zardari is head of state. Shehbaz Sharif is Prime Minister. Checked 2 December 2026.",
+  "repoDescription": "Pakistan citizen desk for the Sharif cabinet in Islamabad, including NADRA, the Federal Board of Revenue, and the Benazir Income Support Programme.",
+  "sources": [
+    "https://www.pakistan.gov.pk/",
+    "https://www.nadra.gov.pk/"
+  ],
+  "ministries": [
+    {
+      "slug": "nhsrc",
+      "name": "Ministry of National Health Services, Regulations and Coordination",
+      "icon": "HeartPulse",
+      "description": "Federal health ministry that steers national programmes, drug regulation and the federal hospitals, while provinces run most routine care.",
+      "services": [
+        {
+          "name": "Sehat-card entitlement check",
+          "description": "Ask whether a household is covered by the health-card programme operating in the province."
+        },
+        {
+          "name": "Federal-hospital referral",
+          "description": "Ask a provincial facility for a referral into a federal hospital in Islamabad or a provincial capital."
+        },
+        {
+          "name": "Drug-complaint",
+          "description": "Report a medicine bought from a licensed seller to the regulatory side."
+        }
+      ],
+      "commonIssues": [
+        "Card not found because the CNIC was mistyped",
+        "Referral has no originating number",
+        "Complaint has no batch number"
+      ],
+      "documentTips": [
+        "The CNIC of the head of household is required.",
+        "The receiving hospital looks for that number."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check a health-card entitlement",
+          "steps": [
+            {
+              "title": "Quote the CNIC",
+              "body": "A name search is not how the programme finds a family."
+            },
+            {
+              "title": "Keep the referral",
+              "body": "An unsigned slip is not a booking."
+            },
+            {
+              "title": "Read the batch",
+              "body": "A shop name without a batch is a weak file."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "federal-education",
+      "name": "Ministry of Federal Education and Professional Training",
+      "icon": "GraduationCap",
+      "description": "Federal ministry for federal education institutions, professional training and the boards that sit in this sector.",
+      "services": [
+        {
+          "name": "Federal-board result check",
+          "description": "Ask how a federal-board result is verified."
+        },
+        {
+          "name": "Federal-school admission",
+          "description": "Apply for a place in a federal educational institution."
+        },
+        {
+          "name": "Skills-course enrolment",
+          "description": "Enrol in a federal professional-training course."
+        }
+      ],
+      "commonIssues": [
+        "Certificate name differs from the CNIC",
+        "Admission refused because the domicile district is missing",
+        "Course full for the district"
+      ],
+      "documentTips": [
+        "Quote the roll number, the year and the board.",
+        "Bring the CNIC or B-form and the domicile."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Verify a federal-board result",
+          "steps": [
+            {
+              "title": "Quote the roll number",
+              "body": "A surname search is not reliable."
+            },
+            {
+              "title": "Name the district",
+              "body": "A province name does not place the child."
+            },
+            {
+              "title": "Name the district centre",
+              "body": "Lahore and Peshawar do not share one list."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Receipt",
+      "description": "The finance ministry steers the Federal Board of Revenue for the national tax number, returns and clearances.",
+      "services": [
+        {
+          "name": "National tax number",
+          "description": "Register for a national tax number with the Federal Board of Revenue."
+        },
+        {
+          "name": "Tax-clearance certificate",
+          "description": "Request a clearance for a contract or a file another office has asked for."
+        },
+        {
+          "name": "Sales-tax registration",
+          "description": "Register a business for sales tax when the rules require it."
+        }
+      ],
+      "commonIssues": [
+        "Registration refused because the CNIC does not match",
+        "Clearance older than the office allows",
+        "Registration name differs from the SECP or sole-proprietor record"
+      ],
+      "documentTips": [
+        "The CNIC and the name must agree.",
+        "Quote the tax number and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Register for a national tax number",
+          "steps": [
+            {
+              "title": "Match the CNIC",
+              "body": "FBR will not open a number on an unmatched name."
+            },
+            {
+              "title": "Quote the NTN",
+              "body": "A business name can match more than one file."
+            },
+            {
+              "title": "Match the legal name",
+              "body": "A shop signboard is not the taxpayer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of Interior",
+      "icon": "Shield",
+      "description": "The interior ministry covers internal security and the framework for NADRA identity and immigration documents.",
+      "services": [
+        {
+          "name": "CNIC renewal",
+          "description": "Renew a computerised national identity card with NADRA."
+        },
+        {
+          "name": "B-form for a child",
+          "description": "Apply for a child's B-form so schools and health programmes can see the child."
+        },
+        {
+          "name": "Passport-booklet status",
+          "description": "Ask the immigration directorate about a passport booklet already lodged."
+        }
+      ],
+      "commonIssues": [
+        "Biometrics do not match the old card",
+        "B-form refused because a parent's CNIC is expired",
+        "Status request missing the token"
+      ],
+      "documentTips": [
+        "Book the NADRA centre for the district.",
+        "Renew the parent card first if the centre requires it."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Renew a CNIC",
+          "steps": [
+            {
+              "title": "Use the district centre",
+              "body": "A relative cannot renew the card without authority."
+            },
+            {
+              "title": "Renew the parent card",
+              "body": "The child record hangs off the parent."
+            },
+            {
+              "title": "Quote the token",
+              "body": "A first name will not find the booklet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bisp",
+      "name": "Benazir Income Support Programme",
+      "icon": "HandHeart",
+      "description": "The federal social-safety programme households ask about for cash support, surveyed separately from a provincial zakat file.",
+      "services": [
+        {
+          "name": "BISP eligibility check",
+          "description": "Check whether a household is on the Benazir Income Support survey."
+        },
+        {
+          "name": "Payment-complaint",
+          "description": "Report a missed Benazir Income Support payment for a named month."
+        },
+        {
+          "name": "Survey-update request",
+          "description": "Ask for a survey update after a birth or a death in the household."
+        }
+      ],
+      "commonIssues": [
+        "Household missing after a district move",
+        "Complaint has no CNIC",
+        "Update refused without the civil paper"
+      ],
+      "documentTips": [
+        "The CNIC of the woman beneficiary is the usual key.",
+        "Quote the CNIC and the last payment month you did receive."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check BISP eligibility",
+          "steps": [
+            {
+              "title": "Quote that CNIC",
+              "body": "A husband's name alone is not the survey key."
+            },
+            {
+              "title": "Quote the month",
+              "body": "A general complaint with no month is closed."
+            },
+            {
+              "title": "Bring the civil paper",
+              "body": "The programme will not change a household from a verbal claim."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "food-security",
+      "name": "Ministry of National Food Security and Research",
+      "icon": "Wheat",
+      "description": "Federal ministry for food security, research and the farmer schemes that sit above provincial agriculture departments.",
+      "services": [
+        {
+          "name": "Farmer registration",
+          "description": "Register a grower for a federal food-security scheme."
+        },
+        {
+          "name": "Wheat-support status",
+          "description": "Ask whether a registered grower is on the current wheat-support list."
+        },
+        {
+          "name": "Seed-complaint",
+          "description": "Report seed supplied under a scheme that failed."
+        }
+      ],
+      "commonIssues": [
+        "Registration missing the tehsil",
+        "Name missing after a tehsil change",
+        "Complaint has no lot number"
+      ],
+      "documentTips": [
+        "Name the district, the tehsil and the crop.",
+        "Quote the registration number."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Register a grower",
+          "steps": [
+            {
+              "title": "Name the tehsil",
+              "body": "A province name does not place the farm."
+            },
+            {
+              "title": "Quote the number",
+              "body": "A new list is not opened under a different spelling."
+            },
+            {
+              "title": "Keep the label",
+              "body": "A verbal description is a weak file."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
